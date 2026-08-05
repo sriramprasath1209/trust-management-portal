@@ -61,6 +61,65 @@ This project focuses on improving data organization, reducing paperwork, and mak
 
 ---
 
+## 🏗️ System Architecture
+
+```text
+                    User
+                      │
+                      ▼
+          ┌────────────────────┐
+          │   React Frontend   │
+          │  (Tailwind CSS UI) │
+          └────────────────────┘
+                      │
+                 HTTP Requests
+                 (Axios Client)
+                      │
+                      ▼
+          ┌────────────────────┐
+          │   FastAPI Backend  │
+          │ REST API + JWT Auth│
+          └────────────────────┘
+                      │
+             SQLAlchemy ORM
+                      │
+                      ▼
+          ┌────────────────────┐
+          │      SQLite        │
+          │     Database       │
+          └────────────────────┘
+```
+
+---
+
+## 📸 Screenshots
+
+### 🔐 Login Page
+![Login Page](screenshots/login-page.png)
+
+### 📊 Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### 👥 Member Management
+![Member Management](screenshots/Member-detail.png)
+
+### 📅 Attendance Portal
+![Attendance Portal](screenshots/Attendance-portal.png)
+
+### 👨‍💼 Staff Management
+![Staff Management](screenshots/Staff-management.png)
+
+### 🚶 Visitor Management
+![Visitor Management](screenshots/Visitors.png)
+
+### 📈 Reports
+![Reports](screenshots/Report.png)
+
+### ⚙️ Settings
+![Settings](screenshots/Settings.png)
+
+---
+
 # 🛠️ Technology Stack
 
 ## Frontend
@@ -205,28 +264,4 @@ Feel free to fork the repository, open an issue, or submit a pull request.
 
 This project is developed for educational and community service purposes.
 
-## 📸 Screenshots
-
-### 🔐 Login Page
-![Login Page](screenshots/login-page.png)
-
-### 📊 Dashboard
-![Dashboard](screenshots/Dashboard.png)
-
-### 👥 Member Management
-![Member Management](screenshots/Member-detail.png)
-
-### 📅 Attendance Portal
-![Attendance Portal](screenshots/Attendance-portal.png)
-
-### 👨‍💼 Staff Management
-![Staff Management](screenshots/Staff-management.png)
-
-### 🚶 Visitor Management
-![Visitor Management](screenshots/Visitors.png)
-
-### 📈 Reports
-![Reports](screenshots/Report.png)
-
-### ⚙️ Settings
-![Settings](screenshots/Settings.png)
+---
