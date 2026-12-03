@@ -24,7 +24,8 @@ A full-stack administrative web application built for **SUKI HOMES TRUST** to ce
 - [Application Workflow](#application-workflow)
 - [API Documentation](#api-documentation)
 - [Database Design](#database-design)
-- [Screenshots and Deployment](#screenshots-and-deployment)
+- [Screenshots](#screenshots)
+- [Deployment](#deployment)
 - [Usage Instructions](#usage-instructions)
 - [Security Considerations](#security-considerations)
 - [Future Enhancements](#future-enhancements)
@@ -580,39 +581,41 @@ erDiagram
 
 ---
 
-## Screenshots and Deployment
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login-page.png)
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### Member Management
+![Member Management](screenshots/Member-detail.png)
+
+### Staff Attendance Portal
+![Attendance Portal](screenshots/Attendance-portal.png)
+
+### Staff Management
+![Staff Management](screenshots/Staff-management.png)
+
+### Visitor Management
+![Visitor Management](screenshots/Visitors.png)
+
+### Reports
+![Reports](screenshots/Report.png)
+
+### Settings
+![Settings](screenshots/Settings.png)
+
+---
+
+## Deployment
 
 ### Live Deployment (Placeholders)
 
 - **Frontend (Vercel)**: `https://your-vercel-deployment-url.vercel.app`
 - **Backend API (Render)**: `https://your-render-service-url.onrender.com`
 - **API Swagger Docs**: `https://your-render-service-url.onrender.com/docs`
-
-### Application Screenshots
-
-#### Login Page
-![Login Page](screenshots/login-page.png)
-
-#### Dashboard
-![Dashboard](screenshots/Dashboard.png)
-
-#### Member Management
-![Member Management](screenshots/Member-detail.png)
-
-#### Staff Attendance Portal
-![Attendance Portal](screenshots/Attendance-portal.png)
-
-#### Staff Management
-![Staff Management](screenshots/Staff-management.png)
-
-#### Visitor Management
-![Visitor Management](screenshots/Visitors.png)
-
-#### Reports
-![Reports](screenshots/Report.png)
-
-#### Settings
-![Settings](screenshots/Settings.png)
 
 ---
 
